@@ -1,0 +1,47 @@
+# === DEPENDENCIAS ===
+node_modules/
+vendor/
+
+# === RUST ===
+target/
+Cargo.lock
+
+# === JAVA / MAVEN ===
+*/target/
+*.class
+*.jar
+
+# === .NET ===
+*/bin/
+*/obj/
+*.user
+
+# === C++ ===
+*.exe
+*.o
+*.out
+v1_soap_client
+v2_translate
+v3_webapp
+
+# === GO ===
+*.test
+
+# === RUBY ===
+.bundle/
+*.gem
+
+# === SISTEMA OPERATIVO ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === EDITORES ===
+.vscode/
+.idea/
+*.swp
+*.suo
+
+# === LOGS ===
+*.log
+tmp/
